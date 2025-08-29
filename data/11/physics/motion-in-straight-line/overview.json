@@ -1,0 +1,16 @@
+{ 
+  "title": "Motion in a Straight Line", 
+  "description": "Study of motion along a straight line, including displacement, velocity, and acceleration", 
+  "key_concepts": [ 
+    "Displacement vs Distance", 
+    "Average and Instantaneous Velocity", 
+    "Equations of Motion", 
+    "Graphical Analysis" 
+  ], 
+  "difficulty_level": "Beginner", 
+  "estimated_time": "4-5 hours", 
+  "prerequisites": [ 
+    "Basic algebra", 
+    "Understanding of units and measurements" 
+  ] 
+} 
